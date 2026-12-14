@@ -18,6 +18,14 @@
 
 - Chatting with my group or just listening to my friends talk.
 
+_______
+
+<p align="center">
+  <img src="Không Có Tiêu Đề736_20261025213703.png" width="200">
+</p>
+
+________
+
 <h1 align=center">۶ৎ 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆</h1>
 
 - I'm an artist, but I barely draw... hehe.
