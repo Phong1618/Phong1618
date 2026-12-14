@@ -71,7 +71,11 @@ People who don't respect my boundaries.
 
 18+ jokes or any kind of inappropriate jokes.
 
-People who take jokes way too far.</h1>
+People who take jokes way too far.
+
+<p align="center">
+  <img src="Không Có Tiêu Đề737_20261025214227.png" width="1000">
+</p>
 
 <p align="center">
   <img src="Messenger_creation_1720420583127953.jpeg" width="1000">
