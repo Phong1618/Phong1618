@@ -73,10 +73,22 @@ People who don't respect my boundaries.
 
 People who take jokes way too far.
 
+________
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=23ECF7B8&background=1DF4FF3F&center=true&width=435&lines=++++++++%F0%9D%96%B3%F0%9D%97%88+%F0%9D%97%85%F0%9D%97%88%F0%9D%97%8F%F0%9D%96%BE+%F0%9D%97%88%F0%9D%97%87%F0%9D%96%BE+%F0%9D%96%BF%F0%9D%97%8B%F0%9D%97%88%F0%9D%97%86+%F0%9D%97%8D%F0%9D%97%88%F0%9D%97%88+%F0%9D%96%BF%F0%9D%96%BA%F0%9D%97%8B+%F0%9D%97%8D%F0%9D%97%88+%F0%9D%96%BC%F0%9D%96%BA%F0%9D%97%85%F0%9D%97%85)](https://git.io/typing-svg)
+
+<pl align="center">
+𝐼𝑠 𝑛𝑜𝑡 𝑡𝑜 𝑙𝑜𝑣е 𝑎𝑡 𝑎𝑙𝑙, 𝑡𝑜 𝑤ℎ𝑜𝑚 𝑖𝑠 𝑖𝑡 𝐼 𝑡𝑎𝑙𝑘?
+
 <p align="center">
   <img src="Không Có Tiêu Đề737_20261025214227.png" width="1000">
 </p>
 
+<p align= "center">
+𝐵𝑢𝑡 𝐼 𝑤𝑎𝑛𝑡, 𝐼 𝑤𝑎𝑛𝑡 𝑡𝑜 𝑏𝑒𝑙𝑖𝑒𝑣𝑒 𝑇ℎ𝑎𝑡 𝑦𝑜𝑢 𝑐𝑎𝑛 𝑠𝑡𝑖𝑙𝑙 ℎ𝑒𝑎𝑟 𝑚𝑒 𝑤ℎ𝑒𝑛 𝑦𝑜𝑢'𝑟𝑒 𝑗𝑢𝑠𝑡 𝑚𝑒𝑚𝑜𝑟𝑦 ♡ 𓂃 
+
+_______
+
 <p align="center">
-  <img src="Messenger_creation_1720420583127953.jpeg" width="1000">
+  <img  src="Messenger_creation_1720420583127953.jpeg" width="1000">
 </p>
