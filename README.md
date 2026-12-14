@@ -5,5 +5,74 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=23ECF7B8&background=1DF4FF3F&width=435&lines=.+%E1%B5%90%E1%B5%83%CA%B8+%E1%B5%97%CA%B0%E1%B5%89+%CB%A2%E1%B5%97%E1%B5%83%CA%B3%CB%A2+%E1%B5%98%E1%B5%96%E1%B5%92%E2%81%BF+%E1%B5%97%CA%B0%E1%B5%89+%E1%B5%92%E1%B6%9C%E1%B5%89%E1%B5%83%E2%81%BF+%E1%B5%96%CA%B3%E1%B5%83%CA%B8+%E1%B6%A0%E1%B5%92%CA%B3+%CA%B8%E1%B5%92%E1%B5%98.)](https://git.io/typing-svg)
 
 <p align="center">
+  <img src="Không Có Tiêu Đề203_20261025215311.png" width="1000">
+</p>
+
+<h1 align=center"> /ᐠ - ˕ -マ Get to know me!</h1>
+  
+۶ৎ Like
+
+- I love AFKing while listening to music.
+
+- Drawing / playing roblox.
+
+- Chatting with my group or just listening to my friends talk.
+
+<h1 align=center">۶ৎ 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆</h1>
+
+- I'm an artist, but I barely draw... hehe.
+
+- I really love taking care of my OCs and mascots!
+
+- Petty quiet, so I mostly just listen rather than talk. I don't really approach people I don't know either.
+
+- I don't like random mean jokes, especially from people I'm not close with.
+
+- Mostly Offtab + AFK.
+
+- I'm not really comfortable with strangers randomly approaching me or trying to befriend me out of nowhere. It makes me really awkward and nervous.
+
+- I'm also not comfortable with random cuds or physical contact from people I don't know. I'm only okay with that kind of stuff when it comes to my friends.
+
+- I'm really shy around strangers, so please don't take it personally if I suddenly walk away when you approach me.
+
+- Please don't be rude or say unnecessarily harsh things. It makes things really awkward for me.
+
+<h1 align=center">۶ৎ 𝑭𝒂𝒏𝒅𝒐𝒎𝒔</h1>
+
+- R1999
+-
+- Unstable SMP
+- 
+- Forsaken
+-
+- The Mimic
+-
+
+<h1 align=center">۶ৎ 𝑩𝒐𝒖𝒏𝒅𝒂𝒓𝒊𝒆𝒔</h1>
+
+Please don't make weird, mean or over-the-top jokes about my friends, whether you know them or not.
+
+I especially don't like it when someone deliberately makes my friends uncomfortable.
+
+Please be respectful towards the people I care about.
+
+<h1 align=center">۶ৎ 𝑫𝑵𝑰!</h1>
+
+K-pop Demon Hunters.
+
+Boundary breakers.
+
+Rude people.
+
+People who constantly ragebait for no reason. ( I'm honestly tired of dealing with that.)
+
+People who don't respect my boundaries.
+
+18+ jokes or any kind of inappropriate jokes.
+
+People who take jokes way too far.</h1>
+
+<p align="center">
   <img src="Messenger_creation_1720420583127953.jpeg" width="1000">
 </p>
