@@ -53,7 +53,7 @@ _________
 
 - I'm really shy around strangers, so please don't take it personally if I suddenly walk away when you approach me.
 
-- Please don't be rude or say unnecessarily harsh things. It makes things really awkward for me.
+- Don't be rude or say unnecessarily harsh things. It makes things really awkward for me.
 
 <p align="center">
   <img src="Messenger_creation_1764330859027908.jpeg" width="900">
@@ -72,11 +72,11 @@ _________
 
 <h1 align=center">۶ৎ 𝑩𝒐𝒖𝒏𝒅𝒂𝒓𝒊𝒆𝒔</h1>
 
-Please don't make weird, mean or over-the-top jokes about my friends, whether you know them or not.
+Don't make weird, mean or over-the-top jokes about my friends, whether you know them or not.
 
 I especially don't like it when someone deliberately makes my friends uncomfortable.
 
-Please be respectful towards the people I care about.
+Be respectful towards the people I care about.
 
 <h1 align=center">۶ৎ 𝑫𝑵𝑰!</h1>
 
