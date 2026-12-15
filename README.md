@@ -21,7 +21,7 @@
 _______
 
 <p align="center">
-  <img src="Không Có Tiêu Đề736_20261025213703.png" width="200">
+  <img src=" Khong_Co_Tieu_e787_20261215023747 (1).png" width="200">
 </p>
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა 𝑖 𝑙𝑢𝑣 𝑚𝑦 𝐶ℎ𝑙𝑜𝑒 𝑠𝑜 𝑠𝑜𝑜𝑜 𝑠𝑚𝑚!!
 
@@ -95,7 +95,7 @@ ________
 𝐼𝑠 𝑛𝑜𝑡 𝑡𝑜 𝑙𝑜𝑣е 𝑎𝑡 𝑎𝑙𝑙, 𝑡𝑜 𝑤ℎ𝑜𝑚 𝑖𝑠 𝑖𝑡 𝐼 𝑡𝑎𝑙𝑘?
 
 <p align="center">
-  <img src="Không Có Tiêu Đề737_20261025214227.png" width="1000">
+  <img src="Khong_Co_Tieu_e788_20261215023853 (1).png" width="1000">
 </p>
 
 <p align= "center">
