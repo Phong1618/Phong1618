@@ -111,6 +111,7 @@ _______
 _________
 
 <p align="center">
+  <img src="Khong_Co_Tieu_e792_20261215140713.png" width="60">
 <img src="https://komarev.com/ghpvc/?username=Phong1618&label=Chloe%21%21&color=78C2A4&style=for-the-badge">
 
 _________
