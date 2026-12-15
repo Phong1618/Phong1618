@@ -18,15 +18,15 @@
 
 - Chatting with my group or just listening to my friends talk.
 
-_______
+__________
 
 <p align="center">
-  <img src=" Không Có Tiêu Đề736_20261025213703.png" width="200">
+<img src="Không Có Tiêu Đề736_20261025213703.png" width="200">
 </p>
+
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა 𝑖 𝑙𝑢𝑣 𝑚𝑦 𝐶ℎ𝑙𝑜𝑒 𝑠𝑜 𝑠𝑜𝑜𝑜 𝑠𝑚𝑚!!
 
-
-________
+_________
 
 <h1 align=center">۶ৎ 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆</h1>
 
