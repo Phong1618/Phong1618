@@ -21,9 +21,8 @@
 __________
 
 <p align="center">
-<img src="Không Có Tiêu Đề736_20261025213703.png" width="200">
+  <img src="Khong_Co_Tieu_e726_20261215124628 (1).png" width="200">
 </p>
-
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა 𝑖 𝑙𝑢𝑣 𝑚𝑦 𝐶ℎ𝑙𝑜𝑒 𝑠𝑜 𝑠𝑜𝑜𝑜 𝑠𝑚𝑚!!
 
 _________
@@ -49,7 +48,7 @@ _________
 - Please don't be rude or say unnecessarily harsh things. It makes things really awkward for me.
 
 <p align="center">
-  <img src="Messenger_creation_1764330859027908.jpeg" width="1100">
+  <img src="Messenger_creation_1764330859027908.jpeg" width="900">
 </p>
 
 <h1 align=center">۶ৎ 𝑭𝒂𝒏𝒅𝒐𝒎𝒔</h1>
@@ -95,7 +94,7 @@ ________
 𝐼𝑠 𝑛𝑜𝑡 𝑡𝑜 𝑙𝑜𝑣е 𝑎𝑡 𝑎𝑙𝑙, 𝑡𝑜 𝑤ℎ𝑜𝑚 𝑖𝑠 𝑖𝑡 𝐼 𝑡𝑎𝑙𝑘?
 
 <p align="center">
-  <img src="Khong_Co_Tieu_e788_20261215023853 (1).png" width="1000">
+  <img src="Khong_Co_Tieu_e788_20261215023853 (1).png" width="700">
 </p>
 
 <p align= "center">
