@@ -49,7 +49,7 @@ _________
 
 - I'm not really comfortable with strangers randomly approaching me or trying to befriend me out of nowhere. It makes me really awkward and nervous.
 
-- I'm also not comfortable with random hugs or physical contact from people I don't know. (It's only okay when my friends do it, so please don't do it if we're not close.)
+- I'm also not comfortable with random hugs or interactions involving my skin  from people I don't know. (It's only okay when my friends do it, so please don't do it if we're not close.)
 
 - I'm really shy around strangers, so please don't take it personally if I suddenly walk away when you approach me.
 
