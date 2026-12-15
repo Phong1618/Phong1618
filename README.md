@@ -110,3 +110,40 @@ _________
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Phong1618&label=Chloe%21%21&color=78C2A4&style=for-the-badge">
+
+_________
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&pause=1000&color=23ECF7B8&background=1DF4FF3F&center=true&width=435&lines=%E1%B5%90%CA%B8+%E1%B5%90%E1%B5%98%E1%B5%90+%E1%B5%97%E1%B5%92%CB%A1%E1%B5%88+%E1%B5%90%E1%B5%89+%E1%B5%97%CA%B0%E1%B5%83%E1%B5%97+%CB%A2%CA%B0%E1%B5%89'%CB%A2+%CA%B7%E1%B5%92%CA%B3%CA%B3%E2%81%B1%E1%B5%89%E1%B5%88+%E1%B5%83%E2%81%BF%E1%B5%88+%E2%81%B1+%E1%B6%9C%E1%B5%92%E1%B5%98%CB%A1%E1%B5%88%E2%81%BF'%E1%B5%97+%E1%B5%8D%E2%81%B1%E1%B5%9B%E1%B5%89+%E1%B5%83+%CB%A2%CA%B0%E2%81%B1%E1%B5%97)](https://git.io/typing-svg)
+
+<p align="center">
+  <img src="1000073214-removebg-preview.png" width="1000">
+</p> <details>
+<summary>▼ <font color="#F1BA85"> ⁱ ʰᵃᵛᵉ ᶠʳⁱᵉⁿᵈˢ ʷʰᵒ ᵘⁿᵈᵉʳˢᵗᵃⁿᵈ ᵐᵉ, ᵗʰᵉⁱʳ ⁿᵃᵐᵉˢ ᵃʳᵉ : </font></summary>
+
+<p align="center">
+ʚ <a href="https://github.com/cryingovermath  " style="color:#F1BA85;">
+  @cryingovermath
+</a> ୨ৎ
+
+<a href="https://github.com/Orelie2qqq" style="color:#F1BA85;">
+  @Orelie2qqq
+</a>
+୨ৎ
+<a href="https://github.com/smoveiky" style="color:#F1BA85;">
+  @smoveiky
+</a>
+୨ৎ
+<a href="https://github.com/r-yz97" style="color:#F1BA85;">
+  @r-yz97
+</a> 
+୨ৎ
+<a href="https://github.com/Phong1618" style="color:#F1BA85;">
+  @Phong1618
+</a> 
+୨ৎ
+<a href="https://github.com/Yto1976" style="color:#F1BA85;">
+  @Yto1976 
+</a> ɞ
+ 
+</p>
+</details>
