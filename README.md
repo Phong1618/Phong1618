@@ -118,7 +118,7 @@ _________
 <p align="center">
   <img src="1000073214-removebg-preview.png" width="1000">
 </p> <details>
-<summary>▼ <font color="#F1BA85"> ⁱ ʰᵃᵛᵉ ᶠʳⁱᵉⁿᵈˢ ʷʰᵒ ᵘⁿᵈᵉʳˢᵗᵃⁿᵈ ᵐᵉ, ᵗʰᵉⁱʳ ⁿᵃᵐᵉˢ ᵃʳᵉ : </font></summary>
+<summary>▼ <font color="#F1BA85"> ⁱ ʰᵃᵛᵉ ᶠʳⁱᵉⁿᵈˢ ʷʰᵒ ᵘⁿᵈᵉʳˢᵗᵃⁿᵈ ᵐᵉ, ᵗʰᵉⁱʳ ⁿᵃᵐᵉˢ ᵃʳᵉ: </font></summary>
 
 <p align="center">
 ʚ <a href="https://github.com/cryingovermath  " style="color:#F1BA85;">
@@ -137,8 +137,8 @@ _________
   @r-yz97
 </a> 
 ୨ৎ
-<a href="https://github.com/Phong1618" style="color:#F1BA85;">
-  @Phong1618
+<a href=" https://github.com/Lamnee13" style="color:#F1BA85;">
+  @Lamnee13
 </a> 
 ୨ৎ
 <a href="https://github.com/Yto1976" style="color:#F1BA85;">
@@ -147,3 +147,5 @@ _________
  
 </p>
 </details>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=1000&color=23ECF7B8&background=1DF4FF3F&center=true&width=435&lines=%EA%92%B0+%E1%B4%9B%CA%9C%E1%B4%87%CA%8F+%E1%B4%85%E1%B4%8F%C9%B4'%E1%B4%9B+%EA%9C%B1%E1%B4%80%CA%8F+%E1%B4%8D%E1%B4%9C%E1%B4%84%CA%9C%2C+%CA%99%E1%B4%9C%E1%B4%9B+%E1%B4%9B%CA%9C%E1%B4%87%CA%8F+%CA%9C%E1%B4%80%E1%B4%A0%E1%B4%87+%E1%B4%80%CA%9F%E1%B4%A1%E1%B4%80%CA%8F%EA%9C%B1+%CA%9F%C9%AA%EA%9C%B1%E1%B4%9B%E1%B4%87%C9%B4%E1%B4%87%E1%B4%85+2+%E1%B4%8D%E1%B4%87+%EA%92%B1+)](https://git.io/typing-svg)
