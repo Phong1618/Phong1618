@@ -31,6 +31,12 @@ _________
 
 <h1 align=center">۶ৎ 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆</h1>
 
+- You can call me Phong.
+
+- 21yo.
+  
+- Birthday : 18/7୨ৎ
+
 - I'm an artist, but I barely draw... hehe.
 
 - I really love taking care of my OCs and mascots!
